@@ -1,0 +1,6 @@
+{
+  "name": "Softfocus: the design model that starts soft",
+  "description": "Softfocus is a design model that turns loose ideas into finished visuals you can steer frame by frame.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
